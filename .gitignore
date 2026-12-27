@@ -1,0 +1,10 @@
+vendor/
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+basic/vendor/
+basic/runtime/
+basic/web/assets/
